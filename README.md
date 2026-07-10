@@ -81,7 +81,7 @@ Sin embargo, con esto no se puede tomar decisiones y se requiere la ayuda de un 
 ---
 # Criterios de evaluación
 
-1. Aplicación de las etiquetas desde el problema grupal seleccionado basado en criterio técnico de la pregunta de investigación
+1. Aplicación de las etiquetas desde el problema grupal seleccionado basado en criterio técnico de la pregunta según el caso
 2. Aplicar técnicas de limpieza de datos a través de la identificación de valores nulos, registros duplicados y fuera de formato
 3. Justifica los indicadores de negocio propuestos con respecto a los resultados obtenidos del EDA de acuerdo a las variables individuales y su combinación por nivel estratégico, táctico y operacional (Al menos 3 indicadores por nivel, según corresponda)
 
