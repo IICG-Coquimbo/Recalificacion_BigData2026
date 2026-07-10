@@ -55,6 +55,8 @@ Todos los comandos requeridos son proporcionados dentro de la evaluación, por l
 ### 5. Guía de Modificaciones Internas en el Código
 Dentro de las celdas del archivo del examen, encontrará las instrucciones específicas con los cambios de código solicitados. Lea cuidadosamente lo necesario antes de realizar cualquier modificación.
 
+---
+
 # Caso de Negocio: "Café & Hojas" – Optimizando el Catálogo Híbrido
 
 1. El Contexto y el Modelo de Negocio
